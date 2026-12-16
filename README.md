@@ -22,44 +22,53 @@
 
 ---
 
-## 🧭 What I do
+## 👋 Konstantin Parashchuk — Industrial Automation & SCADA Software Engineer
 
-Most of my repositories are **experiments rather than finished products** —
-I like exploring unconventional ideas and learning how complex systems work from the inside.
-Each one now carries a tagged release as a starting point, and the tree is the source of truth.
+I commission control systems for a living and build the industrial software
+I wish existed. MSc in Control in Technical Systems (LETI, 2025); automation
+engineer since 2023 — Siemens TIA Portal / STEP 7 / PCS 7, OWEN, Zentec,
+IEC 61131-3, and the protocols that tie plants together: Modbus, OPC UA,
+MQTT, Profinet, Profibus, EtherNet/IP.
 
-Areas I keep coming back to:
+Open to relocation — EU, Canada, USA, India, Singapore, Australia.
 
-- **Deterministic / real-time systems** — pushing every decision to compile time; OS kernels, RTOS, event-driven runtimes
-- **Embedded & low-level C / C++** — branchless fixed-point math, lock-free primitives, FPU-less MCUs, old-style text rendering
-- **MIME-as-Storage** — a whole ecosystem built around the idea that *everything should be `.eml`*
-- **Agent memory & orchestration (SINT)** — hash-chain provenance, semantic registers, multi-agent MCP tooling
-- **Industrial automation** — PLCs, SCADA, Modbus, AutoCAD electrical tooling, GOST document pipelines
-- **Graphics & game engines** — Vulkan/OpenGL, sparse-world simulation, image upscaling
+### Flagship work
 
----
+- **[mbSCADA](https://github.com/kostyk348/mbscada-rs)** — a clean-room
+  Modbus Poll + Slave commissioning tool with a SCADA mode, in Rust/Tauri 2.
+  Modbus TCP/RTU/ASCII, byte-exact `.mbp`/`.mbw` round-trip with the original
+  tools, 32-branch rules and alarms, mimic diagrams, computed tags, a
+  multi-slave simulator with error injection (including physical RS-485),
+  bus scanner, raw monitor, CSV historian — in a ~6 MB executable, with CI,
+  tests, and regular tagged releases. The OPC UA (pure Rust, no OpenSSL) and
+  MQTT bridges are experimental; field feedback welcome.
 
-## 🚀 Now
+- **[CapsuleCraft](https://github.com/kostyk348/CapsuleCraft)** — a
+  local-first knowledge base where every note is a real RFC 5322 `.eml`
+  file: no database, no cloud. Rust + egui native shell, React web build.
 
-- **CapsuleCraft** — the flagship: a local-first knowledge base where every note is an `.eml` file. Rust + egui native shell, React web build, eight themes, offline AI integrations.
-- **mbSCADA** (`mbscada-rs`) and **`cadcraft`** — the two automation products: a Modbus Poll-grade SCADA client and an AutoCAD-compatible drafting tool, both written from scratch.
-- **DSO / PHASE / SINT** — research track: deterministic runtimes and reversible computing on one side, hash-chained agent memory and MCP tooling on the other.
-- **Every public repository** carries a tagged release, a README with a CI/release/licence badge row, and — where a build recipe is reproducible — a green GitHub Actions check.
+- **Automation tooling** — [mbparse](https://github.com/kostyk348/mbparse),
+  a zero-dependency Modbus RTU/TCP frame analyzer in C, plus AutoCAD
+  electrical tooling and GOST document pipelines built for real
+  engineering workflows.
 
-## ⭐ Selected work
+### How I build
 
-| Project | What it is | ★ |
-|---|---|---|
-| [**CapsuleCraft**](https://github.com/kostyk348/CapsuleCraft) | Local-first note editor and planner where every note is a real RFC 5322 `.eml` file — no database, no cloud. Rust + egui shell, React web build. | 30 |
-| [**mbSCADA**](https://github.com/kostyk348/mbscada-rs) | Modbus Poll + SCADA on Rust/Tauri 2: Modbus TCP·RTU·ASCII, byte-exact `.mbp`/`.mbw` round-trip, per-row rules, mimic diagrams, sparklines, CSV log. | 6 |
-| [**cadcraft**](https://github.com/kostyk348/cadcraft) | Open-source computer-aided design and drafting: AutoCAD-style command line, object snaps, layers, DXF. | — |
-| [**DSO-Controllab**](https://github.com/kostyk348/DSO-Controllab) | Deterministic Systems Optimization — verified execution plans and resource contracts for control systems. | 4 |
-| [**pdf-translate**](https://github.com/kostyk348/pdf-translate) | Layout-preserving PDF translation, 30+ languages, local DeepLX backend, no API key. | 4 |
-| [**mime-os**](https://github.com/kostyk348/mime-os) | Single-file `.eml` container OS stack: mmap reader, hash-chained delta log, KV, IPC bus, tag-DB. | 3 |
-| [**MPTC**](https://github.com/kostyk348/MPTC) | Multi-Phase Ternary Computing — branchless fixed-point C99 for ultra-low-power MCUs. | 2 |
-| [**DSO-TRON**](https://github.com/kostyk348/DSO-TRON) | Deterministic RTOS kernel in the μITRON 4.0 tradition: static allocation, lock-free IPC, time-triggered scheduling. | 2 |
+Implementation of my larger projects is AI-assisted. The architecture,
+product decisions, compatibility targets, and trade-offs are mine — for
+example, mbSCADA's byte-exact file compatibility and its pure-Rust,
+no-OpenSSL OPC UA stack. I can explain why each of those decisions was
+made and what it cost.
 
-All 115 public repositories: [browse](https://github.com/kostyk348?tab=repositories).
+### Also here
+
+Around 115 public repositories of research and experiments: deterministic
+and real-time systems (DSO-TRON, DSO), embedded and low-level C/C++
+(branchless fixed-point math, lock-free primitives, FPU-less MCUs), a
+MIME-as-storage ecosystem built on the idea that everything should be
+`.eml`, agent memory and orchestration (SINT), and graphics/game-engine
+work. Most carry tagged releases and READMEs; the tree is the source of
+truth.
 
 ## 🌐 Sites
 
